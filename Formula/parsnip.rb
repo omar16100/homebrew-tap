@@ -5,19 +5,19 @@ class Parsnip < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/omar16100/parsnip/releases/download/v0.2.0/parsnip-macos-arm64.tar.gz"
-      sha256 "922c79cb6a68e23a4a028e308dcb3670cb77e51b4b32e5922b9d3461eb7552b4"
+      url "https://github.com/omar16100/parsnip/releases/download/v0.3.0/parsnip-macos-arm64.tar.gz"
+      sha256 "8ae06f4a7c8662cf53adf1bc6b6b75d3e5b91ba4add67f90d5ea90346418feb2"
     end
     on_intel do
-      url "https://github.com/omar16100/parsnip/releases/download/v0.2.0/parsnip-macos-amd64.tar.gz"
-      sha256 "94c76210ceb68151f036acd40dd4b60454b1a1a8d14f93f7aaccc78d465f1f39"
+      url "https://github.com/omar16100/parsnip/releases/download/v0.3.0/parsnip-macos-amd64.tar.gz"
+      sha256 "813795f6e0181d77ded5ee1ad2c9caa7085a8be2117904b1a1ab64d49ab80edc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/omar16100/parsnip/releases/download/v0.2.0/parsnip-linux-amd64.tar.gz"
-      sha256 "243c72efc0e7ab1105241445fe31011e8665a720ff3b4d0409b9456e5952d8aa"
+      url "https://github.com/omar16100/parsnip/releases/download/v0.3.0/parsnip-linux-amd64.tar.gz"
+      sha256 "9382acde9a5d8f7a8a2a48a8c5f5a44ad7d3dca7a582f1dc6802e4e12fafd3f0"
     end
   end
 
